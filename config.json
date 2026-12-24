@@ -1,0 +1,200 @@
+{
+  "toggle_hotkey": "f6",
+  "cast_key": "e",
+  "hold_action": "space",
+  "input_mode": "auto",
+  "cast_press_duration": 0.08,
+  "recast_delay": 1.0,
+  "bite_timeout": 35.0,
+  "end_confirm_seconds": 0.25,
+  "kd_bar": 0.18,
+  "kd_fish": 0.05,
+  "deadzone": 0.015,
+  "target_offset": 0.0,
+  "auto_eat_enabled": true,
+  "eat_key": "7",
+  "eat_count": 1,
+  "eat_wait_seconds": 15.0,
+  "eat_cooldown_seconds": 20.0,
+  "farm_toggle_hotkey": "f7",
+  "farm_record_hotkey": "f11",
+  "farm_vip_mode": false,
+  "farm_water_key": "3",
+  "farm_seed_key": "1",
+  "farm_water_action_key": "g",
+  "farm_harvest_key": "e",
+  "farm_initial_charges": 10,
+  "farm_stage_minutes": 6.0,
+  "farm_harvest_wait_seconds": 5.0,
+  "farm_refill_seconds": 10.0,
+  "farm_step_forward": 0.75,
+  "farm_step_side": 0.85,
+  "farm_camera_mode": "line_3p",
+  "farm_auto_loop": true,
+  "farm_water_path": {
+    "to_water": [
+      [
+        0.0,
+        "d",
+        true
+      ],
+      [
+        0.132,
+        "w",
+        true
+      ],
+      [
+        0.414,
+        "d",
+        false
+      ],
+      [
+        0.877,
+        "d",
+        true
+      ],
+      [
+        1.016,
+        "d",
+        false
+      ],
+      [
+        1.484,
+        "d",
+        true
+      ],
+      [
+        1.614,
+        "d",
+        false
+      ],
+      [
+        1.724,
+        "d",
+        true
+      ],
+      [
+        1.836,
+        "d",
+        false
+      ],
+      [
+        1.95,
+        "d",
+        true
+      ],
+      [
+        2.058,
+        "d",
+        false
+      ],
+      [
+        2.658,
+        "w",
+        false
+      ]
+    ],
+    "from_water": [
+      [
+        0.0,
+        "w",
+        true
+      ],
+      [
+        0.242,
+        "a",
+        true
+      ],
+      [
+        0.658,
+        "w",
+        false
+      ],
+      [
+        1.158,
+        "w",
+        true
+      ],
+      [
+        1.26,
+        "a",
+        false
+      ],
+      [
+        1.72,
+        "space",
+        true
+      ],
+      [
+        1.834,
+        "space",
+        false
+      ],
+      [
+        2.523,
+        "d",
+        true
+      ],
+      [
+        3.249,
+        "d",
+        false
+      ],
+      [
+        3.791,
+        "a",
+        true
+      ],
+      [
+        4.423,
+        "a",
+        false
+      ],
+      [
+        4.805,
+        "a",
+        true
+      ],
+      [
+        5.173,
+        "a",
+        false
+      ],
+      [
+        5.595,
+        "w",
+        false
+      ],
+      [
+        6.271,
+        "d",
+        true
+      ],
+      [
+        6.543,
+        "d",
+        false
+      ],
+      [
+        6.669,
+        "w",
+        true
+      ],
+      [
+        6.767,
+        "w",
+        false
+      ]
+    ]
+  },
+  "farm_auto_eat_enabled": true,
+  "farm_eat_key": "7",
+  "farm_eat_count": 1,
+  "farm_eat_wait_seconds": 15.0,
+  "active_tool": "farming",
+  "target_fps": 60,
+  "always_on_top": false,
+  "alert_sound_enabled": false,
+  "custom_roi": null,
+  "monitor_index": 1
+}
